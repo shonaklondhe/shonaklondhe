@@ -21,11 +21,11 @@ Software Developer with hands-on experience in **Python, Machine Learning and AP
 IEEE International Conference ACROSET 2025
 
 ## Tech Stack
-**Languages:** Python · JavaScript · SQL · HTML/CSS
-**ML & Data:** scikit-learn · Pandas · Matplotlib, Numpy
-**Backend:** Django · REST APIs · Odoo
-**Databases:** PostgreSQL · MongoDB · SQLite
-**Tools:** Git · GitHub · VS Code
+- **Languages:** Python · JavaScript · SQL · HTML/CSS
+- **ML & Data:** scikit-learn · Pandas · Matplotlib · NumPy
+- **Backend:** Django · REST APIs · Odoo
+- **Databases:** PostgreSQL · MongoDB · SQLite
+- **Tools:** Git · GitHub · VS Code
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/shonaklondhe/) · [Email](mailto:Shonaklondhe.it@gmail.com)
