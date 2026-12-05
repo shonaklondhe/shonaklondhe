@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Shonak!
 
-<!--
-**shonaklondhe/shonaklondhe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer with hands-on experience in **Python, Machine Learning and API integrations**. I build ML models, backend systems and full client applications.
 
-Here are some ideas to get you started:
+## Experience
+**Junior Software Developer, Techspawn Solutions** (Oct 2025 – Aug 2026)
+- Built and customized Odoo ERP modules (Python, XML, PostgreSQL)
+- Developed REST API integrations: WooCommerce ↔ Odoo and a Shopify ↔ Odoo connector with auto-sync
+- Migrated models and integrations from Odoo v16 to v17
+- Delivered a complete client website end-to-end
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Machine Learning Developer Intern, Mira Advance Engineering** (2024)
+- Built Logistic Regression, K-Means and Linear Regression models with scikit-learn (up to 90% accuracy)
+- Deployed Django-based ML web apps
+
+**Python Developer Intern, Mira Advance Engineering** (2024)
+- Built Tkinter desktop apps with SQLite and MongoDB
+
+## Publication
+**To Enhance Crop Fertilizer Prediction Using Machine Learning and IoT**
+IEEE International Conference ACROSET 2025
+
+## Tech Stack
+**Languages:** Python · JavaScript · SQL · HTML/CSS
+**ML & Data:** scikit-learn · Pandas · Matplotlib, Numpy
+**Backend:** Django · REST APIs · Odoo
+**Databases:** PostgreSQL · MongoDB · SQLite
+**Tools:** Git · GitHub · VS Code
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/shonaklondhe/) · [Email](mailto:Shonaklondhe.it@gmail.com)
